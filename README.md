@@ -1,5 +1,7 @@
 # Personal site
 
+[Visit here](https://dudddleee.github.io/)
+
 A one-page academic site: plain HTML and CSS, no build step.
 
 - `index.html`: the page. Replace the placeholder text; copy an `<div class="item">` block per paper.
